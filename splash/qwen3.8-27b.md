@@ -1,4 +1,4 @@
-# Qwen3.8 27B UD-Q4_K_M
+# Qwen3.8 27B
 
 ## Results
 
@@ -16,5 +16,6 @@
 | Item | Value |
 | --- | --- |
 | Local device | M4 Max 32c, 36 GB VRAM |
+| Model | `unsloth/Qwen3.8-27B-GGUF:Q4_K_M` |
 | Software | Splash |
 | Settings | 128K context, text only, thinking on |
